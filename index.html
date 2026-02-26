@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EliteSmile Dental</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f9fbfd;color:#333;scroll-behavior:smooth;}
+
+header{
+background:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 15px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{font-weight:700;font-size:22px;color:#0a74da;}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+nav a:hover{color:#0a74da;}
+
+.hero{
+height:90vh;
+background:linear-gradient(135deg,#0a74da,#0d8bff);
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{font-size:48px;margin-bottom:20px;}
+.hero p{font-size:18px;margin-bottom:30px;}
+
+.btn{
+background:white;
+color:#0a74da;
+padding:15px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+.btn:hover{background:#e6f2ff;}
+
+.section{padding:80px 8%;text-align:center;}
+.section h2{font-size:32px;margin-bottom:40px;}
+
+.services,.features,.testimonials{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:30px;
+width:300px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+transition:0.4s;
+}
+.card:hover{transform:translateY(-10px);}
+
+.card h3{margin-bottom:15px;color:#0a74da;}
+
+.booking{
+background:white;
+padding:60px;
+border-radius:20px;
+max-width:600px;
+margin:auto;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.booking input,.booking textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.booking button{
+width:100%;
+padding:15px;
+background:#0a74da;
+color:white;
+border:none;
+border-radius:30px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+.booking button:hover{background:#065bb5;}
+
+.testimonial-card{
+background:#ffffff;
+padding:25px;
+border-radius:15px;
+width:280px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.floating-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#0a74da;
+color:white;
+padding:15px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#0a74da;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:80px;
+}
+
+@media(max-width:768px){
+.hero h1{font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">EliteSmile Dental</div>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Book</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Luxury Dental Experience</h1>
+<p>Advanced treatments with effortless online booking.</p>
+<a href="#booking" class="btn">Book Appointment</a>
+</div>
+</section>
+
+<section class="section" id="services">
+<h2>Our Premium Services</h2>
+<div class="services">
+<div class="card">
+<h3>Dental Implants</h3>
+<p>Permanent and natural-looking solutions.</p>
+</div>
+<div class="card">
+<h3>Teeth Whitening</h3>
+<p>Brighten your smile safely and effectively.</p>
+</div>
+<div class="card">
+<h3>Cosmetic Dentistry</h3>
+<p>Enhance your smile aesthetics confidently.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Why Choose Us</h2>
+<div class="features">
+<div class="card">
+<h3>Modern Technology</h3>
+<p>Latest dental equipment and techniques.</p>
+</div>
+<div class="card">
+<h3>Experienced Team</h3>
+<p>Highly qualified dental specialists.</p>
+</div>
+<div class="card">
+<h3>Comfort Focused</h3>
+<p>Pain-free and relaxing environment.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>What Our Patients Say</h2>
+<div class="testimonials">
+<div class="testimonial-card">
+<p>"Best dental clinic I’ve ever visited. Highly recommend!"</p>
+<strong>- Sarah M.</strong>
+</div>
+<div class="testimonial-card">
+<p>"Professional team and smooth booking process."</p>
+<strong>- James L.</strong>
+</div>
+<div class="testimonial-card">
+<p>"My smile has never looked better!"</p>
+<strong>- Emily R.</strong>
+</div>
+</div>
+</section>
+
+<section class="section" id="booking">
+<h2>Book Your Appointment</h2>
+<div class="booking">
+<form action="https://formsubmit.co/daltoplus111@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="New Dental Appointment Booking!">
+
+    <input type="text" name="Name" placeholder="Full Name" required>
+    <input type="email" name="Email" placeholder="Email Address" required>
+    <input type="tel" name="Phone" placeholder="Phone Number" required>
+    <input type="date" name="Preferred Date" required>
+    <textarea name="Message" placeholder="Message"></textarea>
+
+    <button type="submit">Confirm Booking</button>
+
+</form>
+</div>
+</section>
+
+<footer id="contact">
+© 2026 EliteSmile Dental – All Rights Reserved
+</footer>
+
+<a href="#booking" class="floating-btn">Book Now</a>
+
+</body>
+</html>
